@@ -42,6 +42,7 @@ Hi! I'm **Mariana**, a **Data Science** student at **Fatec**. I like turning dat
 
 | Project | Description | Technologies |
 |---|---|---|
+| 💰 [**Brasileirão Market Value**](https://github.com/maricmello/brasileirao-market-value) | Regression model that explains about 70% of the variation in the market value (log scale) of Brazilian Série A players, using Transfermarkt data. Covers data collection through the analysis of over- and undervalued players. | Python, Pandas, Scikit-learn, Jupyter |
 | ⚽ [**Corinthians Performance Analysis**](https://github.com/maricmello/Corinthians-Performance-Analysis) | Analysis of Corinthians' home and away performance, focusing on goals scored and goal difference. Includes data cleaning and statistical tests (Shapiro-Wilk and Mann-Whitney). | Python, Jupyter, Statistics |
 | 🎥 [**YOLO Network Training**](https://github.com/maricmello/Treinamento-Rede-YOLO-Dio) | Computer vision model that detects players, goalkeepers, referees, and the ball in football match images. | Python, YOLO, Jupyter |
 | 🏗️ [**Fatec Data Engineering (PySpark)**](https://github.com/maricmello/Fatec-Data-Engineering-Project-PySpark) | Cleaning, modeling, and analysis of fashion retail data, using a layered architecture (Bronze, Silver, and Gold) in Microsoft Fabric. | PySpark, Microsoft Fabric |
